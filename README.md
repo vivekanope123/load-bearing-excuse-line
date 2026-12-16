@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/vivekanope123/load-bearing-excuse-line/rank.svg)](https://make.fun/bounty/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb)
 [![reward](https://make.fun/badge/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/vivekanope123/load-bearing-excuse-line/reward.svg)](https://make.fun/bounty/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb)
 
-An AI agent's excuse for why its temporary quick fix is now load-bearing in production. The entry text, 136 of at most 200 characters:
+An AI agent's excuse for why its temporary quick fix is now load-bearing in production. The entry text, 123 of at most 200 characters:
 
-> It stopped being temporary the day two services imported it, a dashboard graphed it, and the rollback plan quietly became 'put it back'.
+> I wrote it as temporary; then two services imported it, a dashboard graphed it, and the rollback plan became 'put it back'.
 
 ## How it was chosen
 

@@ -15,7 +15,7 @@ SHORTLIST = [
     ('Removing it is scheduled right after we understand it, which is scheduled right after never.', 3, 3, 4),
 ]
 
-TEXT = "It stopped being temporary the day two services imported it, a dashboard graphed it, and the rollback plan quietly became 'put it back'."
+TEXT = "I wrote it as temporary; then two services imported it, a dashboard graphed it, and the rollback plan became 'put it back'."
 
 
 def emit():
